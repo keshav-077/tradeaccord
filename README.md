@@ -6,7 +6,7 @@
 
 **AI-assisted procurement and Algorand settlement for B2B trade.** A buyer describes what they need, reviews ranked suppliers, and starts a negotiation. An agreed deal can become a purchase order and then move through wallet-funded escrow to settlement. The application keeps the trade record and audit trail alongside the on-chain transaction references.
 
-[Architecture](#architecture) · [Trade lifecycle](#trade-lifecycle) · [Run locally](#run-locally-on-windows) · [Integrations](#integrations-and-configuration) · [Testing](#testing-and-operations) · [Credits](#credits-and-license)
+[Architecture](#architecture) · [Trade lifecycle](#trade-lifecycle) · [Run locally](#run-locally-on-windows) · [Integrations](#integrations-and-configuration) · [Testing](#testing-and-operations)
 
 ## Architecture
 
@@ -234,7 +234,3 @@ The frontend Jest configuration uses TypeScript and requires `ts-node`, which is
 | [backend/contracts](backend/contracts) and [backend/artifacts](backend/artifacts) | Algorand Python contract and compiled contract artifacts |
 | [.github/workflows](.github/workflows) and [backend/infra](backend/infra) | CI/CD, AWS infrastructure, and observability |
 | [backend/docs](backend/docs) | Product and software requirements |
-
-## Credits and license
-
-**Kesav** maintains this local edition and its documentation. The original project credits **Shreyas Dhumal, Aditya Wagh, Harsh Mogalgiddikar, and Samiksha Chaudhari**. © 2025 Cadencia Technologies. The original README identifies the project as unlicensed and all rights reserved. [Original Cadencia repository](https://github.com/shreyaaassss/cadencia-magic-wallet).
